@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3a241a" />
+  <title>La Casita de Don Pepe · Comida criolla y parrillas</title>
+  <meta name="description" content="La Casita de Don Pepe — restaurante criollo y parrillas en San Juan de Miraflores. Donde la tradición se vive en cada receta. Comida criolla, parrillas, pollo a la brasa y marinos." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="La Casita de Don Pepe" />
+  <meta property="og:description" content="Donde la tradición se vive en cada receta. Comida criolla y parrillas en SJM." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="#inicio" class="brand" aria-label="La Casita de Don Pepe — inicio">
+        <span class="brand-mark" aria-hidden="true">🍢</span>
+        <span class="brand-text">
+          <span class="brand-line-1">La Casita de</span>
+          <span class="brand-line-2">Don Pepe</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#ambiente">Ambiente</a>
+        <a href="#carta">Carta</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://wa.me/51933568171" class="nav-cta" target="_blank" rel="noopener">Reservar</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#ambiente">Ambiente</a>
+      <a href="#carta">Carta</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://wa.me/51933568171" class="nav-cta" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="inicio">
+    <img class="hero-photo"
+         src="assets/img/hero.webp"
+         srcset="assets/img/hero-sm.webp 960w, assets/img/hero.webp 1600w"
+         sizes="100vw"
+         alt="Parrilla criolla de La Casita de Don Pepe"
+         fetchpriority="high" decoding="async" />
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-anim>Cocina criolla &middot; Parrillas &middot; Desde el corazón</p>
+      <h1 class="hero-title">
+        <span data-anim>Donde la tradición</span>
+        <span data-anim>se vive en</span>
+        <span data-anim class="hero-accent">cada receta</span>
+      </h1>
+      <p class="hero-sub" data-anim>
+        La Casita de Don Pepe — el sabor de casa, las brasas de siempre y
+        la sazón que reúne a la familia en San Juan de Miraflores.
+      </p>
+      <div class="hero-actions" data-anim>
+        <a href="#carta" class="btn btn-primary">Ver la carta</a>
+        <a href="https://wa.me/51933568171?text=Hola%20Don%20Pepe,%20quiero%20hacer%20un%20pedido" class="btn btn-ghost" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>desliza</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== TIRA DE VALORES ===================== -->
+  <section class="strip" aria-label="Lo que nos hace especiales">
+    <div class="strip-item" data-anim><span class="strip-ico">🔥</span><span>Carbón &amp; leña</span></div>
+    <div class="strip-item" data-anim><span class="strip-ico">🥘</span><span>Recetas de la abuela</span></div>
+    <div class="strip-item" data-anim><span class="strip-ico">🏡</span><span>Ambiente de casa</span></div>
+    <div class="strip-item" data-anim><span class="strip-ico">👨‍👩‍👧</span><span>Para toda la familia</span></div>
+  </section>
+
+  <!-- ===================== NOSOTROS ===================== -->
+  <section class="nosotros" id="nosotros">
+    <div class="nosotros-grid">
+      <div class="nosotros-media" data-anim="left">
+        <img class="nosotros-img" src="assets/img/nosotros.webp"
+             alt="La familia de La Casita de Don Pepe" loading="lazy" decoding="async" />
+        <div class="nosotros-badge" data-anim>
+          <span class="nosotros-badge-num">+20</span>
+          <span class="nosotros-badge-txt">años de sazón</span>
+        </div>
+      </div>
+
+      <div class="nosotros-text">
+        <p class="eyebrow" data-anim>Nuestra historia</p>
+        <h2 class="section-title" data-anim>Una casita, una mesa larga, <em>un mismo cariño</em></h2>
+        <p data-anim>
+          Todo empezó con la olla de Don Pepe y el deseo simple de cocinar
+          como en casa. Hoy seguimos atizando las mismas brasas y revolviendo
+          las mismas ollas, porque creemos que un buen plato se sirve con
+          historia, paciencia y mucho corazón.
+        </p>
+        <p data-anim>
+          Aquí no eres un cliente: eres familia que llega con hambre. Pasa,
+          siéntate, que la mesa ya está puesta.
+        </p>
+        <ul class="nosotros-points">
+          <li data-anim><strong>Ingredientes frescos</strong> de mercado, todos los días.</li>
+          <li data-anim><strong>Brasas de verdad</strong>, nada de atajos.</li>
+          <li data-anim><strong>Boxes privados</strong> para reuniones y celebraciones.</li>
+          <li data-anim><strong>Partidos en vivo</strong>, para disfrutar en familia y con amigos.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AMBIENTE ===================== -->
+  <section class="ambiente" id="ambiente">
+    <div class="ambiente-head">
+      <p class="eyebrow" data-anim>El ambiente</p>
+      <h2 class="section-title" data-anim>Un rincón con sabor <em>a casa</em></h2>
+      <p class="ambiente-intro" data-anim>Boxes privados, partidos en vivo y la parrilla siempre a la vista. Así se vive La Casita.</p>
+    </div>
+
+    <div class="ambiente-grid">
+      <figure class="amb-item amb-big" data-anim>
+        <img src="assets/img/amb-fachada.webp" alt="Fachada de La Casita de Don Pepe en Av. Los Lirios" loading="lazy" decoding="async" />
+        <figcaption>Nuestra casita en Av. Los Lirios 209</figcaption>
+      </figure>
+      <figure class="amb-item" data-anim>
+        <img src="assets/img/amb-parrilla.webp" alt="Parrilla servida de La Casita de Don Pepe" loading="lazy" decoding="async" />
+        <figcaption>Parrillas a la brasa, recién servidas</figcaption>
+      </figure>
+      <figure class="amb-item" data-anim>
+        <img src="assets/img/amb-interior.webp" alt="Interior y atención de La Casita de Don Pepe" loading="lazy" decoding="async" />
+        <figcaption>Atención cercana, como en familia</figcaption>
+      </figure>
+      <figure class="amb-item" data-anim>
+        <img src="assets/img/amb-equipo.webp" alt="Equipo de La Casita de Don Pepe" loading="lazy" decoding="async" />
+        <figcaption>El equipo que te recibe cada día</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== CARTA ===================== -->
+  <section class="carta" id="carta">
+    <div class="carta-head">
+      <p class="eyebrow" data-anim>Nuestra carta</p>
+      <h2 class="section-title light" data-anim>Lo que sale de la cocina</h2>
+      <p class="carta-intro" data-anim>Precios en soles (S/). Los pedidos para llevar y delivery se coordinan por WhatsApp.</p>
+    </div>
+
+    <!-- Tabs -->
+    <div class="carta-tabs" id="cartaTabs" role="tablist" aria-label="Categorías de la carta">
+      <button class="carta-tab is-active" data-cat="criolla" role="tab">Comida criolla</button>
+      <button class="carta-tab" data-cat="parrillas" role="tab">Parrillas</button>
+      <button class="carta-tab" data-cat="brasa" role="tab">Pollo a la brasa</button>
+      <button class="carta-tab" data-cat="marinos" role="tab">Marinos</button>
+    </div>
+
+    <!-- ===== CRIOLLA ===== -->
+    <div class="carta-panel is-active" data-panel="criolla">
+      <div class="menu-list">
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-lomo.webp" alt="Lomo saltado" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Lomo saltado</h3><span class="dots"></span><span class="price">S/ 28</span></div>
+            <p>Lomo de res salteado al wok con cebolla, tomate y papas fritas, arroz graneado.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <div class="menu-photo ph" data-ph="FOTO · Ají de gallina (600×600)"></div>
+          <div class="menu-info">
+            <div class="menu-row"><h3>Ají de gallina</h3><span class="dots"></span><span class="price">S/ 22</span></div>
+            <p>Cremoso ají amarillo, gallina deshilachada, nueces y queso. Con papa y aceituna.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <div class="menu-photo ph" data-ph="FOTO · Seco con frejoles (600×600)"></div>
+          <div class="menu-info">
+            <div class="menu-row"><h3>Seco de res con frejoles</h3><span class="dots"></span><span class="price">S/ 25</span></div>
+            <p>Res cocida en culantro y chicha, frejoles cremosos, arroz y sarza criolla.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <div class="menu-photo ph" data-ph="FOTO · Tallarín saltado (600×600)"></div>
+          <div class="menu-info">
+            <div class="menu-row"><h3>Tallarín saltado criollo</h3><span class="dots"></span><span class="price">S/ 24</span></div>
+            <p>Fideos salteados al wok con res o pollo, verduras crocantes y sazón de casa.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <div class="menu-photo ph" data-ph="FOTO · Causa rellena (600×600)"></div>
+          <div class="menu-info">
+            <div class="menu-row"><h3>Causa rellena</h3><span class="dots"></span><span class="price">S/ 18</span></div>
+            <p>Papa amarilla con limón y ají, rellena de pollo o atún, palta y huevo.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- ===== PARRILLAS ===== -->
+    <div class="carta-panel" data-panel="parrillas">
+      <div class="menu-list">
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-parrilla.webp" alt="Parrilla familiar" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Parrilla familiar (4 personas)</h3><span class="dots"></span><span class="price">S/ 95</span></div>
+            <p>Bife, pollo, chorizo, anticucho y mollejas. Con papas, ensalada y cremas.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-bife.webp" alt="Bife de chorizo a la parrilla" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Bife de chorizo</h3><span class="dots"></span><span class="price">S/ 39</span></div>
+            <p>Corte jugoso a la brasa, término a elección. Guarnición y chimichurri de la casa.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-anticucho.webp" alt="Anticuchos a la brasa" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Anticuchos de corazón</h3><span class="dots"></span><span class="price">S/ 20</span></div>
+            <p>Dos palitos marinados en ají panca, con papa dorada y choclo.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <div class="menu-photo ph" data-ph="FOTO · Mollejitas (600×600)"></div>
+          <div class="menu-info">
+            <div class="menu-row"><h3>Mollejitas a la parrilla</h3><span class="dots"></span><span class="price">S/ 23</span></div>
+            <p>Doraditas al carbón con limón y sal de maras. Crocantes por fuera, suaves por dentro.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <div class="menu-photo ph" data-ph="FOTO · Chorizo parrillero (600×600)"></div>
+          <div class="menu-info">
+            <div class="menu-row"><h3>Choripán de la casa</h3><span class="dots"></span><span class="price">S/ 15</span></div>
+            <p>Chorizo a la brasa en pan crocante, chimichurri y sarza criolla.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- ===== POLLO A LA BRASA ===== -->
+    <div class="carta-panel" data-panel="brasa">
+      <div class="menu-list">
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-pollo-entero.webp" alt="Pollo entero a la brasa" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Pollo entero a la brasa</h3><span class="dots"></span><span class="price">S/ 58</span></div>
+            <p>Marinado 24 h y dorado al carbón. Con papas fritas, ensalada y cremas.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-medio-pollo.webp" alt="Medio pollo a la brasa" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Medio pollo a la brasa</h3><span class="dots"></span><span class="price">S/ 32</span></div>
+            <p>La porción ideal para compartir. Papas, ensalada y nuestras cremas.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-cuarto.webp" alt="Cuarto de pollo a la brasa" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Cuarto de pollo</h3><span class="dots"></span><span class="price">S/ 18</span></div>
+            <p>Pierna o pecho a elección, con papas fritas y ensalada fresca.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-combo.webp" alt="Combo Don Pepe de pollo a la brasa" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Combo Don Pepe</h3><span class="dots"></span><span class="price">S/ 75</span></div>
+            <p>Pollo entero + porción de salchipapa + gaseosa de 1.5 L. Para la familia.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- ===== MARINOS ===== -->
+    <div class="carta-panel" data-panel="marinos">
+      <div class="menu-list">
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-ceviche.webp" alt="Ceviche clásico" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Ceviche clásico</h3><span class="dots"></span><span class="price">S/ 30</span></div>
+            <p>Pescado fresco en leche de tigre, cebolla, camote, choclo y cancha.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <img class="menu-photo" src="assets/img/plato-ceviche-mixto.webp" alt="Ceviche mixto" loading="lazy" decoding="async" />
+          <div class="menu-info">
+            <div class="menu-row"><h3>Ceviche mixto</h3><span class="dots"></span><span class="price">S/ 35</span></div>
+            <p>Pescado y mariscos surtidos en leche de tigre intensa. Guarniciones criollas.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <div class="menu-photo ph" data-ph="FOTO · Arroz con mariscos (600×600)"></div>
+          <div class="menu-info">
+            <div class="menu-row"><h3>Arroz con mariscos</h3><span class="dots"></span><span class="price">S/ 33</span></div>
+            <p>Arroz meloso al ají panca con mariscos frescos y un toque de culantro.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <div class="menu-photo ph" data-ph="FOTO · Jalea mixta (600×600)"></div>
+          <div class="menu-info">
+            <div class="menu-row"><h3>Jalea mixta</h3><span class="dots"></span><span class="price">S/ 42</span></div>
+            <p>Fritura crocante de pescado y mariscos con sarza y yuca dorada.</p>
+          </div>
+        </article>
+        <article class="menu-item" data-anim>
+          <div class="menu-photo ph" data-ph="FOTO · Chicharrón de pescado (600×600)"></div>
+          <div class="menu-info">
+            <div class="menu-row"><h3>Chicharrón de pescado</h3><span class="dots"></span><span class="price">S/ 28</span></div>
+            <p>Trozos de pescado rebozados y crocantes, con yuca, sarza y salsa tártara.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="carta-foot" data-anim>
+      <p>¿Antojo de algo? Arma tu pedido y escríbenos.</p>
+      <a href="https://wa.me/51933568171?text=Hola%20Don%20Pepe,%20quiero%20hacer%20un%20pedido%20de%20la%20carta" class="btn btn-primary" target="_blank" rel="noopener">Pedir ahora por WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- ===================== EQUIPO ===================== -->
+  <section class="equipo" id="equipo">
+    <div class="equipo-head">
+      <p class="eyebrow" data-anim>Nuestra gente</p>
+      <h2 class="section-title" data-anim>Las manos detrás del sabor</h2>
+      <p class="equipo-intro" data-anim>Una familia que cocina para tu familia. Estos son los que atizan el fuego cada día.</p>
+    </div>
+
+    <div class="equipo-grid">
+      <article class="team-card" data-anim>
+        <img class="team-photo" src="assets/img/team-gisel.webp" alt="Chef Gisel, jefa de cocina" loading="lazy" decoding="async" />
+        <h3>Chef Gisel</h3>
+        <span class="team-role">Jefa de cocina criolla</span>
+        <p>Guardiana de las recetas de la casa. Su sazón es la que enamora en cada plato.</p>
+      </article>
+      <article class="team-card" data-anim>
+        <img class="team-photo" src="assets/img/team-roberto.webp" alt="Roberto, maestro parrillero" loading="lazy" decoding="async" />
+        <h3>Roberto</h3>
+        <span class="team-role">Maestro parrillero</span>
+        <p>El que cuida las brasas. 20 años logrando que cada corte quede en su punto.</p>
+      </article>
+      <article class="team-card" data-anim>
+        <img class="team-photo" src="assets/img/team-jonathan.webp" alt="Jonathan, mozo y anfitrión" loading="lazy" decoding="async" />
+        <h3>Jonathan</h3>
+        <span class="team-role">Mozo &amp; anfitrión de salón</span>
+        <p>La sonrisa que te recibe. Se asegura de que te sientas como en casa.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO / UBICACIÓN ===================== -->
+  <section class="contacto" id="contacto">
+    <div class="contacto-grid">
+      <div class="contacto-info">
+        <p class="eyebrow light" data-anim>Visítanos</p>
+        <h2 class="section-title light" data-anim>Te esperamos en la casita</h2>
+
+        <ul class="info-list">
+          <li data-anim>
+            <span class="info-ico">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              <p>Av. Los Lirios 209, San Juan de Miraflores (SJM), Lima · a una cuadra del Mall del Sur</p>
+            </div>
+          </li>
+          <li data-anim>
+            <span class="info-ico">🕒</span>
+            <div>
+              <strong>Horario de atención</strong>
+              <p>Todos los días · 8:00 a.m. – 11:30 p.m.</p>
+            </div>
+          </li>
+          <li data-anim>
+            <span class="info-ico">📞</span>
+            <div>
+              <strong>Pedidos &amp; reservas</strong>
+              <p><a href="https://wa.me/51933568171" target="_blank" rel="noopener">+51 933 568 171</a> (WhatsApp)</p>
+            </div>
+          </li>
+          <li data-anim>
+            <span class="info-ico">💳</span>
+            <div>
+              <strong>Medios de pago</strong>
+              <p>Efectivo · Tarjeta · Yape · Plin</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="contacto-actions" data-anim>
+          <a href="https://wa.me/51933568171?text=Hola%20Don%20Pepe,%20quiero%20reservar%20una%20mesa" class="btn btn-primary" target="_blank" rel="noopener">Reservar mesa</a>
+          <a href="https://maps.google.com/?q=Av.+Los+Lirios+209+San+Juan+de+Miraflores+Lima" class="btn btn-ghost light" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+
+        <div class="socials" data-anim>
+          <a href="https://www.instagram.com/lacasitadedonpepe/" class="social" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.43.42.69.83.9 1.4.18.45.37 1.05.43 2.25.06 1.27.07 1.65.07 4.86s0 3.6-.07 4.86c-.06 1.2-.25 1.8-.42 2.25-.22.56-.48.98-.9 1.4-.43.42-.84.68-1.41.9-.45.17-1.05.36-2.25.42-1.27.06-1.65.07-4.86.07s-3.6 0-4.86-.07c-1.2-.06-1.8-.25-2.25-.42a3.8 3.8 0 0 1-1.4-.9 3.8 3.8 0 0 1-.9-1.41c-.18-.45-.37-1.05-.43-2.25C2.21 15.6 2.2 15.21 2.2 12s0-3.6.07-4.86c.06-1.2.25-1.8.42-2.25.22-.56.48-.98.9-1.4.43-.42.84-.68 1.41-.9.45-.17 1.05-.36 2.25-.42C8.4 2.21 8.79 2.2 12 2.2Zm0 1.8c-3.16 0-3.53.01-4.78.07-.92.04-1.42.2-1.75.33-.44.17-.75.37-1.08.7-.33.33-.53.64-.7 1.08-.13.33-.29.83-.33 1.75C3.3 9.18 3.3 9.55 3.3 12s0 2.82.06 4.07c.04.92.2 1.42.33 1.75.17.44.37.75.7 1.08.33.33.64.53 1.08.7.33.13.83.29 1.75.33 1.25.06 1.62.07 4.78.07s3.53-.01 4.78-.07c.92-.04 1.42-.2 1.75-.33.44-.17.75-.37 1.08-.7.33-.33.53-.64.7-1.08.13-.33.29-.83.33-1.75.06-1.25.07-1.62.07-4.07s-.01-2.82-.07-4.07c-.04-.92-.2-1.42-.33-1.75a2.9 2.9 0 0 0-.7-1.08 2.9 2.9 0 0 0-1.08-.7c-.33-.13-.83-.29-1.75-.33C15.53 4.01 15.16 4 12 4Zm0 3.06A4.94 4.94 0 1 1 7.06 12 4.94 4.94 0 0 1 12 7.06Zm0 1.8A3.14 3.14 0 1 0 15.14 12 3.14 3.14 0 0 0 12 8.86Zm5.14-2.16a1.15 1.15 0 1 1-1.15 1.15 1.15 1.15 0 0 1 1.15-1.15Z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/lacasitadedonpepe" class="social" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8.5h2.5V5.3C16.1 5.2 14.9 5 13.6 5 10.9 5 9.2 6.7 9.2 9.7v2.3H6.5v3.3h2.7V24h3.5v-8.7h2.8l.5-3.3h-3.3V10c0-1 .3-1.5 1.6-1.5Z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@lacasitadedonpepe.rest" class="social" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 5.8c-.9-.6-1.5-1.5-1.7-2.6h-2.7v11.4c0 1.3-1.1 2.4-2.4 2.4a2.4 2.4 0 0 1-1.1-4.6V9.7a5.1 5.1 0 1 0 5.5 5.1V9.3a6.4 6.4 0 0 0 3.5 1V7.6c-.4 0-.8-.1-1.1-.3-.7-.4-.7-.4-.0-1.5Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="contacto-map" data-anim="right">
+        <!-- PLACEHOLDER: mapa o foto del frontis. Reemplazar por <iframe> de Google Maps -->
+        <div class="ph ph-map" data-ph="MAPA · Av. Los Lirios 209, SJM (insertar iframe de Google Maps)"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">🍢</span>
+        <div>
+          <strong>La Casita de Don Pepe</strong>
+          <p>Donde la tradición se vive en cada receta.</p>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Enlaces del pie">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#carta">Carta</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="footer-meta">
+        <p>Av. Los Lirios 209, SJM · Lima</p>
+        <p>Todos los días 8:00 a.m. – 11:30 p.m.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> La Casita de Don Pepe. Hecho con cariño y a fuego lento.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== WHATSAPP FLOTANTE ===================== -->
+  <a href="https://wa.me/51933568171?text=Hola%20Don%20Pepe,%20quiero%20hacer%20un%20pedido" class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3Zm0 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.9.9.9-4.7-.3-.4A9.7 9.7 0 0 1 6.3 15c0-5.4 4.4-9.7 9.7-9.7s9.7 4.3 9.7 9.7-4.4 9.8-9.7 9.8Zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/>
+    </svg>
+    <span class="wa-float-label">Pide por WhatsApp</span>
+    <span class="wa-pulse" aria-hidden="true"></span>
+  </a>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

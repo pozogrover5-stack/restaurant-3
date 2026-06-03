@@ -1,0 +1,7 @@
+# Originales pesados (HEIC/MOV/PNG sin optimizar) — NO se despliegan.
+# Las versiones optimizadas viven en assets/img/.
+imagenes y videos del restaurante/
+
+# Artefactos de desarrollo
+_generate_assets.py
+CLAUDE (2).md
